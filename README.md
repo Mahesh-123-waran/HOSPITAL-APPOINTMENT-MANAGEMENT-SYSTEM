@@ -2,4 +2,4 @@
 
 ### Dashboard Screenshot
 
-![Power BI Dashboard](screenshot.png)
+![Power BI Dashboard](dashboard.png)
